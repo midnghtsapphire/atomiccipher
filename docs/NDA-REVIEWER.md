@@ -25,7 +25,7 @@ Recipient may publish and retain ownership of their **confirmation report** — 
 This agreement grants no license and transfers no intellectual property rights. All Confidential Information remains the property of the Discloser.
 
 ### 5. Term
-Obligations survive for **two (2) years** from the date above, or until the Confidential Information is publicly published by the Discloser, whichever comes first.
+Obligations survive for **two (2) years** from the date above, or until the Confidential Information is publicly published by the Discloser, whichever comes first. If only part of the Confidential Information is published, obligations end for the published items to the extent of that publication and continue for the rest.
 
 ### 6. Standard Terms
 No warranty is given on the materials. Governing law: State of ____________. This agreement may be signed electronically.

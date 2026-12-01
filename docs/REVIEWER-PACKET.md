@@ -11,6 +11,17 @@ Independent confirmation that the published values are recorded correctly from t
 | **Public lane (free colleague review)** | This repo + Zenodo records only | Not required — everything here is already public |
 | **Confidential lane (paid formal review)** | Public materials + unpublished candidates | **Required** — see `docs/NDA-REVIEWER.md`; NDA signed before access |
 
+## Materials provided to reviewers
+
+**Public materials (both lanes):**
+
+1. The values table (recorded values + provenance tier per field)
+2. The source references (cited editions, museum registers)
+3. The image-quality audit output (usable vs flagged images)
+4. The test matrix runner results (GORILA-legacy vs WHOLE, branches, views)
+
+**Confidential addition (confidential lane only):** the unpublished candidates, provided only after the NDA (`docs/NDA-REVIEWER.md`) is signed.
+
 ## What to confirm
 
 | Check | Method | Pass condition |
@@ -26,7 +37,7 @@ Independent confirmation that the published values are recorded correctly from t
 Scholar colleagues review as professional courtesy using only public materials. Recognized by name in the acknowledgments of the final paper, per their preference.
 
 ### Paid independent review (confidential lane)
-Freelance PhD reviewers engaged hourly for a formal confirmation report with signature and affiliation. NDA required before access to unpublished candidates.
+Freelance PhD reviewers (e.g., via Kolabtree or similar) engaged hourly for a formal confirmation report with signature and affiliation. NDA required before access to unpublished candidates.
 
 ## Deliverable
 
